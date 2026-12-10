@@ -1,4 +1,7 @@
-# Arminms Tap
+[![brew test-bot](https://github.com/arminms/homebrew-tap/actions/workflows/tests.yml/badge.svg)](https://github.com/arminms/homebrew-tap/actions/workflows/tests.yml)
+
+# Armin Sobhani Tap
+Tap for Homebrew maintained by Armin Sobhani.
 
 ## How do I install packages?
 

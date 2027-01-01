@@ -5,23 +5,23 @@ class Topplusplus < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arminms/topplusplus/releases/download/0.18.0/top++-macos-universal.tar.gz"
-      sha256 "2a8996a1a3447702262aa6c99ae4cae904f36ba38891351128aa17e046834068"
+      url "https://github.com/arminms/topplusplus/releases/download/0.19.0/top++-macos-universal.tar.gz"
+      sha256 "bd1e2cf9306960e6bb07b0df5a47c80d1b088e36c10f0ad69b31fb8e363bc126"
     end
     on_intel do
-      url "https://github.com/arminms/topplusplus/releases/download/0.18.0/top++-macos-universal.tar.gz"
-      sha256 "2a8996a1a3447702262aa6c99ae4cae904f36ba38891351128aa17e046834068"
+      url "https://github.com/arminms/topplusplus/releases/download/0.19.0/top++-macos-universal.tar.gz"
+      sha256 "bd1e2cf9306960e6bb07b0df5a47c80d1b088e36c10f0ad69b31fb8e363bc126"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arminms/topplusplus/releases/download/0.18.0/top++-linux-aarch64.tar.gz"
-      sha256 "8326fd50001998bddbc2441ddee659ea2286d2eaf1644d6c655d38c6dfe1be92"
+      url "https://github.com/arminms/topplusplus/releases/download/0.19.0/top++-linux-aarch64.tar.gz"
+      sha256 "34ff033954e94e560091202dd432285cf0698901957b968b4ad06c8d95cd03a5"
     end
     on_intel do
-      url "https://github.com/arminms/topplusplus/releases/download/0.18.0/top++-linux-x86_64.tar.gz"
-      sha256 "22308af5ab605c66b584885a4ba5b0cf586851c223a227df3f202434f99c44b8"
+      url "https://github.com/arminms/topplusplus/releases/download/0.19.0/top++-linux-x86_64.tar.gz"
+      sha256 "79e0ca7b285da4cacf297c644c46f25b2fe4cb87cac720759600e1fd1f1d0092"
     end
   end
 
